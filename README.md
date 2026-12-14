@@ -93,3 +93,6 @@ webhook são registrados na tabela `events` do banco (rode `db/schema.sql` de
 novo se o banco já existia — ele só adiciona o que falta). No modo demo sem
 banco, o dashboard mostra compradores de exemplo, marcados como demo, e o
 e-mail demo enxerga o dashboard enquanto `OWNER_EMAIL` estiver vazio.
+
+## v4 — design aprovado
+Login split, biblioteca (hero, bônus, extras) e dashboard reestilizados no design aprovado. Sem mudanca de funcionamento, env vars ou banco.

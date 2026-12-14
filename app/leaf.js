@@ -1,0 +1,1 @@
+export function Leaf({color='#e7c476'}){return(<svg viewBox="0 0 24 24" fill={color} aria-hidden="true"><path d="M20 4C12 4 5 8 4 15c-.3 2 .3 4 .3 4S6 15 10 12c-3 4-4.5 7-4.8 8.2.9.3 2.8.8 4.8.3C17 18.5 20 12 20 4z"/></svg>);}
