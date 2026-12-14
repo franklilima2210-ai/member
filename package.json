@@ -1,0 +1,1 @@
+{"name":"area-membros-natural-pharmacy","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start","test":"node scripts/test-webhook.mjs"},"dependencies":{"next":"^15.5.29","pg":"8.13.1","react":"^19.2.7","react-dom":"^19.2.7"}}
